@@ -2,10 +2,11 @@
 
 # Hi, I'm Atharv 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+%2B+Web3+Developer;Building+ClawRoute+%E2%80%94+80%2B+%E2%98%85+on+GitHub;NestJS+%C2%B7+Solidity+%C2%B7+Solana+%C2%B7+TypeScript;Currently%3A+going+deeper+into+Rust)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+%2B+Web3+Developer;APIs+%C2%B7+integrations+%C2%B7+on-chain+apps;NestJS+%C2%B7+TypeScript+%C2%B7+Solidity+%C2%B7+Solana;Currently%3A+healthcare+%26+finance+integrations)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0xatharv.me-2E9EF7?style=flat-square&logo=vercel&logoColor=white)](https://0xatharv.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-atharvc.tech-2E9EF7?style=flat-square&logo=vercel&logoColor=white)](https://atharvc.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharv-chauhan/)
+[![Fiverr](https://img.shields.io/badge/Fiverr-atharvskills-1DBF73?style=flat-square&logo=fiverr&logoColor=white)](https://www.fiverr.com/atharvskills)
 [![X](https://img.shields.io/badge/X-@atharv404-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/atharv404)
 [![Email](https://img.shields.io/badge/Email-Reach_out-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:atharvskeletons@gmail.com)
 
@@ -17,22 +18,22 @@
 
 - 🎓 B.Tech Information Technology, ABES Engineering College, Ghaziabad (AKTU) — 2023–2027
 - 🛠️ Backend Developer (Freelance) **@ Kumele** — 60+ production REST APIs on NestJS, PostgreSQL & Redis
-- ⛓️ Freelance Web3 Developer **@ Fiverr** since 2023 — 5★ rating, clients across 10+ countries
-- 🧪 Former QA Engineer **@ Contract.dev** — security & edge-case testing for DApp wallet flows
-- 🌱 Actively looking for **paid remote internships/roles** in AI infra & Web3 backend
+- ⛓️ Freelance Web3 Developer **@ Fiverr** since 2023 — 10 client projects, 4.8★ across 9 reviews, clients in the US, Canada, Germany & Sweden
+- 🧪 Former QA Engineer **@ Contract.dev** — end-to-end and edge-case testing for DApp wallet flows
+- 🌱 Looking for an **engineering internship** in backend, integrations, AI infra or Web3
 
 ---
 
-### Featured Build
-
-**[ClawRoute](https://github.com/atharv404/ClawRoute)** — open-source LLM cost router · **80+ ⭐**
-A local proxy that auto-routes LLM requests to cheap or frontier models based on task complexity, cutting API costs 60–90%. Works with any OpenAI-compatible client. Grew to 80+ stars organically within weeks of launch.
+### Recent Builds
 
 | Project | What it does |
 |---|---|
-| **[FinalWhistle](https://github.com/atharv404/finalwhistle)** | On-chain sports settlement oracle + in-play prediction markets on Solana |
-| **[ChainCaster](https://github.com/atharv404/chaincaster-protocol)** | AI agents + staking for live game streams, settled on Avalanche C-Chain |
-| **NFT Marketplace (Kaspa)** | Full-stack marketplace with KasWare wallet integration for client on Fiverr |
+| **[fhir-journey-mcp](https://github.com/Ath404/fhir-journey-mcp)** | Read-only MCP server giving AI agents patient context from any FHIR R4 server, incl. discharged patients with no follow-up booked · 22 tests + live HAPI check |
+| **[recon-trace](https://github.com/Ath404/recon-trace)** | Bank statement vs Tally reconciliation: every result traced to its source row, mismatches held not guessed, totals tied out · 37 tests |
+| **[tross-sdk](https://github.com/Ath404/tross-sdk)** | Typed TypeScript SDK + MCP server for a healthcare EHR/payer API; Zod schemas for 119 operations generated from the public docs |
+| **[solana-tx-firewall](https://github.com/Ath404/solana-tx-firewall)** | Transaction firewall for AI agents on Solana; the verdict is computed in Rust inside a WASM sandbox, so no prompt can change it |
+| **[FinalWhistle](https://github.com/Ath404/FinalWhistle)** | On-chain sports settlement oracle + in-play prediction markets on Solana (TxODDS World Cup Hackathon) · [live demo](https://finalwhistle-gray.vercel.app) |
+| **[ClawRoute](https://www.npmjs.com/package/clawroute)** | LLM cost router: auto-routes requests to cheap or frontier models by task complexity, cutting API costs 60–90% · on npm |
 
 ---
 
@@ -70,10 +71,10 @@ A local proxy that auto-routes LLM requests to cheap or frontier models based on
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=atharv404&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=atharv404&layout=compact&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ath404&show_icons=true&theme=default&hide_border=true&count_private=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ath404&layout=compact&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=atharv404&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Ath404&hide_border=true)
 
 </div>
 
@@ -81,6 +82,6 @@ A local proxy that auto-routes LLM requests to cheap or frontier models based on
 
 <div align="center">
 
-💬 Open to remote backend / Web3 / AI-infra internships — reach out via [email](mailto:atharvskeletons@gmail.com) or [X](https://x.com/atharv404)
+💬 Open to backend / integrations / Web3 / AI-infra internships — reach out via [email](mailto:atharvskeletons@gmail.com) or [X](https://x.com/atharv404)
 
 </div>
