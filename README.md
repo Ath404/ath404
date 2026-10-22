@@ -16,11 +16,11 @@
 
 ### About Me
 
-- 🎓 B.Tech Information Technology, ABES Engineering College, Ghaziabad (AKTU) — 2023–2027
-- 🛠️ Backend Developer (Freelance) **@ Kumele** — 60+ production REST APIs on NestJS, PostgreSQL & Redis
-- ⛓️ Freelance Web3 Developer **@ Fiverr** since 2023 — 10 client projects, 4.8★ across 9 reviews, clients in the US, Canada, Germany & Sweden
-- 🧪 Former QA Engineer **@ Contract.dev** — end-to-end and edge-case testing for DApp wallet flows
-- 🌱 Looking for an **engineering internship** in backend, integrations, AI infra or Web3
+- B.Tech Information Technology, ABES Engineering College, Ghaziabad (AKTU) — 2023–2027
+- Backend Developer (Freelance) **@ Kumele** — 60+ production REST APIs on NestJS, PostgreSQL & Redis
+- Freelance Web3 Developer **@ Fiverr** since 2023 — 10 client projects, 4.8★ across 9 reviews, clients in the US, Canada, Germany & Sweden
+- Former QA Engineer **@ Contract.dev** — end-to-end and edge-case testing for DApp wallet flows
+- Looking for an **engineering internship** in backend, integrations, AI infra or Web3
 
 ---
 
