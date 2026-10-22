@@ -33,7 +33,7 @@
 | **[tross-sdk](https://github.com/Ath404/tross-sdk)** | Typed TypeScript SDK + MCP server for a healthcare EHR/payer API; Zod schemas for 119 operations generated from the public docs |
 | **[solana-tx-firewall](https://github.com/Ath404/solana-tx-firewall)** | Transaction firewall for AI agents on Solana; the verdict is computed in Rust inside a WASM sandbox, so no prompt can change it |
 | **[FinalWhistle](https://github.com/Ath404/FinalWhistle)** | On-chain sports settlement oracle + in-play prediction markets on Solana (TxODDS World Cup Hackathon) · [live demo](https://finalwhistle-gray.vercel.app) |
-| **[ClawRoute](https://www.npmjs.com/package/clawroute)** | LLM cost router: auto-routes requests to cheap or frontier models by task complexity, cutting API costs 60–90% · on npm |
+| **[ClawRoute](https://clawroute.atharvc.tech)** | LLM cost router: auto-routes requests to cheap or frontier models by task complexity, cutting API costs 60–90% · [npm](https://www.npmjs.com/package/clawroute) · [repo](https://github.com/Ath404/ClawRoute) |
 
 ---
 
